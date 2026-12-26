@@ -15,10 +15,14 @@
   border-radius: var(--raio-lg);
   background-color: var(--surface);
   box-shadow: var(--sombra-card);
-  transition: transform 0.3s ease;
+  transition: translate 0.3s ease;
 }
 .card:hover {
-  transform: translateY(-4px);
+  translate: 0 -4px;
+}
+/* mantém o fade de entrada das demais seções junto com o hover */
+.card.fade-in {
+  transition: opacity 1.2s ease-out var(--atraso, 0s), transform 1.2s ease-out var(--atraso, 0s), translate 0.3s ease;
 }
 
 /* Imagem de fundo + logo do projeto centralizado à frente */
